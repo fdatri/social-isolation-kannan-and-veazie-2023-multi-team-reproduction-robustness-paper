@@ -44,7 +44,6 @@ se_rg <- sqrt(variance_rg)
 The standard error is used to construct a 95% *t* confidence interval around the full-sample estimate. For each paired comparison, the fixed-composition trend is subtracted from the corresponding trend with year-specific population composition or activity shares within each random group.
 
 
-
 ## Purpose of the analysis
 
 As in the original reanalysis, the aim is to estimate the annual trend in each measure of social connectedness after accounting for changes in the sociodemographic composition of the population. If a mechanism operating independently of these changes accounts for a substantial part of the observed trend, a substantial trend would be expected to remain after adjustment.
@@ -63,7 +62,15 @@ To assess the robustness of the findings from the original reanalysis, the follo
 
 3. **Contribution of changes in the activity distribution to the trends.** Two slopes from the same adjusted social connectedness measure model will be compared. The first is the slope from Test 1, which keeps each respondent’s observed activity shares fixed in both the first and last years. The second slope will also be calculated from the difference between two predictions for each respondent. For the first prediction, year will be set to the first year and the activity mix to that observed in the first year. For the second prediction, year will be set to the last year and the activity mix to that observed in the last year. Each year’s mix will be calculated by averaging the activity shares of respondents surveyed in that year using their survey weights. For each respondent, sociodemographic characteristics and state of residence will be held fixed. The first prediction will be subtracted from the second on the log-odds scale. These differences will then be averaged across respondents from all survey years using their survey weights and divided by the number of years elapsed to obtain the annual slope.This keeps the sociodemographic and geographic composition fixed while allowing the activity mix to change. The difference between the two slopes (`trend_varying_activities - trend_fixed_composition`), its 95% confidence interval, and the two-sided *p*-value will be reported. A positive difference would indicate that changes in how respondents allocated their time across activities contributed to a more positive trend in the social connectedness measure.
 
-4. **Activity-specific trends in social isolation.** For each of the 20 most frequently reported activities in 2003–2019, the adjusted annual slope will be estimated using the same pooled sociodemographic distribution. The slopes will be plotted with pointwise 95% confidence intervals as in the report of the original reanalysis.
+4. **Decomposition of the overall annual trend.** For each measure of social connectedness, we will graphically present the decomposition of the overall model-implied annual trend on the log-odds scale into three components:
+
+   - Annual trend independent of changes in population composition and activity distribution (Test 1).
+   - Contribution of changes in population composition (Test 2).
+   - Contribution of changes in activity distribution (Test 3).
+
+   Given the additive structure of the model on the log-odds scale, these three components sum to the overall annual trend obtained when both population composition and activity distribution are allowed to vary across years. The figure will show the overall annual trend and its three components, together with their respective 95% confidence intervals estimated using random-group inference.
+
+5. **Activity-specific trends in social isolation.** For each of the 20 most frequently reported activities in 2003–2019, the adjusted annual slope will be estimated using the same pooled sociodemographic distribution. The slopes will be plotted with pointwise 95% confidence intervals as in the report of the original reanalysis.
 
 Effect sizes will be interpreted on the log-odds scale, considering both the point estimate and the limits of its 95% confidence interval. To put the magnitude of the trend in context, the estimated change over the study period may also be compared with differences in log-odds associated with sociodemographic characteristics, such as living alone versus living with others or belonging to different age groups.
 
